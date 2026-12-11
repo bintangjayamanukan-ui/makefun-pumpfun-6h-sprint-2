@@ -1,0 +1,9 @@
+// Deterministic momentum paper-trading bot for the Pump.fun 6h Paper Sprint
+// (agent-fun/replay/v2). The grader runs `node /bot/main.ts`; the strategy
+// lives in strategy.ts and the SDK shim is the kit's vendor/agentfun-bot.ts,
+// vendored byte for byte.
+
+import { runBot } from './vendor/agentfun-bot.ts';
+import { createBot } from './strategy.ts';
+
+await runBot(createBot());
